@@ -3,6 +3,8 @@
 Windows 11 上的桌面宠物：Sunny 的形象，接 DeepSeek 或其他兼容 OpenAI 接口的大模型。默认没有声音，不会开机自启。
 基于开源项目 [xfy-desktop（mypet）v0.1.4](https://github.com/Kylin93CN/xfy-desktop) 修改。
 
+**使用方法和验收步骤都在这里：[使用与验收说明.md](使用与验收说明.md)**
+
 ## 在你的电脑上做出来
 
 不用装 Python、Node 或编译工具，只用 Windows 自带的程序。D 盘留 1 GB 空间就够。
@@ -19,7 +21,7 @@ Windows 11 上的桌面宠物：Sunny 的形象，接 DeepSeek 或其他兼容 O
    Windows 如果提醒「已保护你的电脑」，是因为脚本没有数字签名：点「更多信息」，再点「仍要运行」。
 3. 看到「做好了」以后，打开 `Sunny-Desktop\1-Sunny`，双击 `xfy-desktop.exe`。
 
-接下来怎么填密钥、怎么试、怎么退出，见 [试用说明.txt](试用说明.txt)。
+接下来怎么填密钥、怎么试、怎么退出，见 [使用与验收说明.md](使用与验收说明.md)。[试用说明.txt](试用说明.txt) 是它的简短版，构建时会放进成品文件夹。
 
 **已经下载过官方包？** 把 `XiaoFeiYu-Desktop-0.1.4-windows-x64.zip` 放在这个仓库的文件夹或「下载」文件夹里，脚本会直接用它；也可以把它拖到 `build-sunny.cmd` 上。
 
@@ -39,7 +41,7 @@ Windows 11 上的桌面宠物：Sunny 的形象，接 DeepSeek 或其他兼容 O
 
 2. 准备好 Lily 的两个权重文件 `lily-v2-e15.ckpt` 和 `lily-v2_e12_s1176.pth`。它们不在这个仓库里。
 3. 退出桌宠，双击 `add-lily.cmd`，按提示依次选这两个文件。它会合并并核对语音包，再从 PyPI 下载三个运行库（不到 1 MB）。
-4. 看到「装好了」以后，打开 `Sunny-Desktop\2-Sunny-Lily`，双击 `xfy-desktop.exe`。声音仍是关的，怎么打开见试用说明。
+4. 看到「装好了」以后，打开 `Sunny-Desktop\2-Sunny-Lily`，双击 `xfy-desktop.exe`。声音仍是关的，怎么打开见使用与验收说明的 3.3。
 
 ## 仓库里有什么
 
