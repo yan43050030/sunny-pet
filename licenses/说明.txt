@@ -1,0 +1,8 @@
+这个语音包由以下公开组件改编或收入：
+GPT-SoVITS（MIT）：语音模型结构与中文文本处理，去掉了训练、显卡和网页部分，改成只用处理器运行。
+PaddleSpeech（Apache-2.0）：中文文本正则化和变调规则，随 GPT-SoVITS 收入。
+chinese-roberta-wwm-ext-large（Apache-2.0，见 BERT-wwm）、G2PW 多音字模型（Apache-2.0）：转成 ONNX 并压到 4 位。
+chinese-hubert-base（MIT）：只用来预先算好参考录音的特征，模型本身不在包里。
+OpenCC（Apache-2.0）：简繁词表。CMUdict（BSD）、g2p_en（Apache-2.0）：英文读音。jieba（MIT）：中文分词。libuv（MIT）：随 PyTorch 收入。
+wordsegment（Apache-2.0）、Python、PyTorch、ONNX Runtime、NumPy、pypinyin、cn2an、inflect 等：许可证在 runtime 各自的目录里。
+微软 Visual C++ 运行库和英特尔 OpenMP 运行库不在包里，安装时从 PyPI 上的官方发布文件取。
