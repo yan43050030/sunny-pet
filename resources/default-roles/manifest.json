@@ -1,0 +1,180 @@
+{
+  "roles": {
+    "sunny": {
+      "idle": "builtin/sunny/idle",
+      "listening": "builtin/sunny/idle",
+      "thinking": "builtin/sunny/working",
+      "speaking": "builtin/sunny/milestone"
+    },
+    "xiaofeiyu": {
+      "idle": "builtin/xiaofeiyu/idle",
+      "speaking": "builtin/xiaofeiyu/speaking",
+      "thinking": "builtin/xiaofeiyu/thinking",
+      "listening": "builtin/xiaofeiyu/listening"
+    },
+    "doubao": {
+      "idle": "builtin/doubao/idle",
+      "speaking": "builtin/doubao/speaking",
+      "thinking": "builtin/doubao/thinking",
+      "listening": "builtin/doubao/listening"
+    }
+  },
+  "clips": [
+    {
+      "id": "builtin/xiaofeiyu/idle",
+      "file": "videos/builtin/xiaofeiyu-idle.webm",
+      "label": "待机",
+      "category": "idle",
+      "fps": 24.0,
+      "frames": 158,
+      "duration": 6.583666666666667,
+      "width": 640,
+      "height": 360,
+      "sha256": "5aa6896111bf780c705e4c0ea847a0fc2849b5d60da5b6a1fc0c461cf58a1552"
+    },
+    {
+      "id": "builtin/xiaofeiyu/speaking",
+      "file": "videos/builtin/xiaofeiyu-speaking.webm",
+      "label": "说话",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 158,
+      "duration": 6.583666666666667,
+      "width": 640,
+      "height": 360,
+      "sha256": "fb96e8fae2da35e4deabebe7cdd377f491f80b3170383b99ec875540979e78ad"
+    },
+    {
+      "id": "builtin/xiaofeiyu/thinking",
+      "file": "videos/builtin/xiaofeiyu-thinking.webm",
+      "label": "思考",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 158,
+      "duration": 6.583666666666667,
+      "width": 640,
+      "height": 360,
+      "sha256": "939385f6552b2a618195beb08d66e4a0e6b87470f487c454a90db71fa380a799"
+    },
+    {
+      "id": "builtin/doubao/idle",
+      "file": "videos/builtin/doubao-idle.webm",
+      "label": "待机",
+      "category": "idle",
+      "fps": 24.0,
+      "frames": 192,
+      "duration": 8.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "ba13fa0b17b881ddac2b615515c98d9431614c1b123ae6afe24e8b8bbc531eee"
+    },
+    {
+      "id": "builtin/doubao/speaking",
+      "file": "videos/builtin/doubao-speaking.webm",
+      "label": "说话",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 192,
+      "duration": 8.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "e3373ffbb5864c9f0deab23c2fd3534ac3920d77f020be51ed9fc8d641c43750"
+    },
+    {
+      "id": "builtin/doubao/thinking",
+      "file": "videos/builtin/doubao-thinking.webm",
+      "label": "思考",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 158,
+      "duration": 6.583666666666667,
+      "width": 640,
+      "height": 360,
+      "sha256": "aa99d0ce3b95e7aa5f0b4d988d5111187d69d956432d998aa697d881ce60c609"
+    },
+    {
+      "id": "builtin/xiaofeiyu/listening",
+      "file": "videos/builtin/xiaofeiyu-listening.webm",
+      "label": "聆听",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 192,
+      "duration": 8.0,
+      "width": 640,
+      "height": 360,
+      "sha256": "71ec9ede0ee34786fa467733754b67fe04117826956f23f311e055922318b9a4"
+    },
+    {
+      "id": "builtin/doubao/listening",
+      "file": "videos/builtin/doubao-listening.webm",
+      "label": "聆听",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 158,
+      "duration": 6.583333333333333,
+      "width": 640,
+      "height": 360,
+      "sha256": "a59703aed9d16e76d77613af53974e102536f9b0efb2c714516643df711ed2ec"
+    },
+    {
+      "id": "builtin/sunny/idle",
+      "file": "videos/builtin/sunny-idle.webm",
+      "label": "Sunny 待机",
+      "category": "idle",
+      "fps": 24.0,
+      "frames": 108,
+      "duration": 4.5,
+      "width": 854,
+      "height": 480,
+      "sha256": "518d74d9dab7866bfbc1c8f09a7ff9ba67718522f1ea591fdb075818c8abde98"
+    },
+    {
+      "id": "builtin/sunny/working",
+      "file": "videos/builtin/sunny-working.webm",
+      "label": "Sunny 用电脑",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 108,
+      "duration": 4.5,
+      "width": 854,
+      "height": 480,
+      "sha256": "283ca11ff3945a7ffcc489d65ccf349e4bfc8d29c6c56a0bccd77a6488075b90"
+    },
+    {
+      "id": "builtin/sunny/making_something",
+      "file": "videos/builtin/sunny-making_something.webm",
+      "label": "Sunny 水晶球",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 108,
+      "duration": 4.5,
+      "width": 854,
+      "height": 480,
+      "sha256": "a4a45aeca0b98916ae66ed0531f179fcb3a1e3f2e1124064426949dbcc4c6c96"
+    },
+    {
+      "id": "builtin/sunny/waking",
+      "file": "videos/builtin/sunny-waking.webm",
+      "label": "Sunny 伸懒腰",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 108,
+      "duration": 4.5,
+      "width": 854,
+      "height": 480,
+      "sha256": "05b39446f8d12f8c7226da5990da91bdc13c726771050979225b5f73a8c232cc"
+    },
+    {
+      "id": "builtin/sunny/milestone",
+      "file": "videos/builtin/sunny-milestone.webm",
+      "label": "Sunny 捧星星",
+      "category": "ungrouped",
+      "fps": 24.0,
+      "frames": 108,
+      "duration": 4.5,
+      "width": 854,
+      "height": 480,
+      "sha256": "e6c8c7a7fb174a6e182df7cf794b14e0ec3f785bfe8117983530781cf7169114"
+    }
+  ]
+}
