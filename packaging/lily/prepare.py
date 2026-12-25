@@ -13,6 +13,8 @@ import tarfile
 HERE = Path(__file__).resolve().parents[1]
 PROGRAM = HERE.parent/'1-Sunny'
 PACK = HERE/'setup'/'lily-voice.tar.xz'
+# Runtime libraries that build/lily.py fetched; laid out like the voice engine's folder.
+LIBRARIES = HERE/'setup'/'libraries'
 VOICE_ID = '7f6a0721aea91840c50dc021f6ca6392'
 # What the program writes while running, plus this guide's own file; never copied between versions.
 PRIVATE = {'data', '.runtime', '.webview2'}
@@ -30,7 +32,7 @@ def long(path):
 
 def copy_program():
     if not (PROGRAM/'xfy-desktop.exe').is_file():
-        raise Stop('旁边找不到「1-Sunny」文件夹。请重新解压整个下载，两个文件夹放在一起。')
+        raise Stop('旁边找不到「1-Sunny」文件夹。请先双击仓库里的 build-sunny.cmd，两个文件夹要放在一起。')
     for item in sorted(PROGRAM.iterdir(), key=lambda path: path.suffix == '.exe'):
         if item.name in PRIVATE:
             continue
@@ -55,8 +57,8 @@ def engine():
 
 
 def unpack():
-    if not PACK.is_file():
-        raise Stop('语音包不见了。请重新解压整个下载。')
+    if not PACK.is_file() or not LIBRARIES.is_dir():
+        raise Stop('语音包不完整。请退回仓库文件夹，双击 add-lily.cmd。')
     fresh, target = HERE/'data/new', HERE/'data/tts'
     shutil.rmtree(long(fresh), ignore_errors=True)
     fresh.mkdir(parents=True)
@@ -69,6 +71,8 @@ def unpack():
                 if done//10 > shown:
                     shown = done//10
                     print(f'  {done}%', flush=True)
+        for root in (fresh/'tts/bundles/sovits').iterdir():
+            shutil.copytree(long(LIBRARIES), long(root), dirs_exist_ok=True, copy_function=shutil.copyfile)
         target.mkdir(parents=True, exist_ok=True)
         for item in sorted((fresh/'tts').iterdir(), key=lambda path: path.is_file()):
             place = target/item.name
@@ -95,7 +99,7 @@ def main(files):
         unpack()
         root = engine()
         if root is None:
-            raise Stop('语音包没有解开。请重新解压整个下载再试。')
+            raise Stop('语音包没有解开。请删掉 2-Sunny-Lily 文件夹，再双击 add-lily.cmd。')
     print('3/3 放入 Lily 的两个权重文件\n', flush=True)
     return subprocess.run([str(root/'runtime/python.exe'), '-B', '-I', '-X', 'utf8', str(root/'setup/install.py'), *files]).returncode
 

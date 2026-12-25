@@ -25,12 +25,29 @@ Windows 11 上的桌面宠物：Sunny 的形象，接 DeepSeek 或其他兼容 O
 
 **以后更新：** 重新拿一次仓库，再双击 `build-sunny.cmd`。放在同一个文件夹里时，`1-Sunny` 里的设置和聊天记录会保留。
 
+## 加上 Lily 的声音（可以以后再做）
+
+先做好上面的 `1-Sunny`。语音包约 346 MB，切成 8 份放在 [lily-voice 分支](https://github.com/yan43050030/sunny-pet/tree/lily-voice)，安装时 D 盘再留 2.5 GB 空间。
+
+1. **拿语音包**，两种办法选一种：
+   - 在 lily-voice 分支的页面点 **Code**，再点 **Download ZIP**，解压到仓库文件夹旁边。网不稳的话，也可以逐个点开 8 个文件下载，放进仓库里新建的 `lily-voice` 文件夹。
+   - 或者在仓库文件夹里运行：
+
+     ```
+     git clone --depth 1 --single-branch --branch lily-voice https://github.com/yan43050030/sunny-pet.git lily-voice
+     ```
+
+2. 准备好 Lily 的两个权重文件 `lily-v2-e15.ckpt` 和 `lily-v2_e12_s1176.pth`。它们不在这个仓库里。
+3. 退出桌宠，双击 `add-lily.cmd`，按提示依次选这两个文件。它会合并并核对语音包，再从 PyPI 下载三个运行库（不到 1 MB）。
+4. 看到「装好了」以后，打开 `Sunny-Desktop\2-Sunny-Lily`，双击 `xfy-desktop.exe`。声音仍是关的，怎么打开见试用说明。
+
 ## 仓库里有什么
 
 | 位置 | 内容 |
 | --- | --- |
 | `build-sunny.cmd`、`build/` | 构建脚本，和成品每个文件的校验值 |
 | `resources/default-roles/` | Sunny 的头像和透明动画 |
+| `add-lily.cmd`、`packaging/lily/` | 加上 Lily 声音的安装脚本 |
 | `services/`、`apps/desktop/` | 后端和界面源码，`apps/desktop/dist` 是编译好的界面 |
 | `tests/` | 测试 |
 | `docs/` | 原项目的说明和安装指南 |

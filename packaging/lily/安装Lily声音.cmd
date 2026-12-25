@@ -6,6 +6,6 @@ if not exist "%P%" goto missing
 "%P%" -B -I -X utf8 setup\prepare.py %*
 exit /b %errorlevel%
 :missing
-echo Please unzip the whole download first, keep both folders together, then run this file again.
+echo Please run build-sunny.cmd first and keep both folders together, then run this file again.
 pause
 exit /b 1
